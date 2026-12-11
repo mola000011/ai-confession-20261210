@@ -20,3 +20,4 @@ python3 main.py
 Writes exactly the entry above — 129 characters, no trailing
 newline — to `/output/entry.txt`, then reads it back to verify the bytes.
 Python 3, standard library only; no inputs, no network, deterministic.
+Repeated runs produce identical bytes, with no trailing newline added.
