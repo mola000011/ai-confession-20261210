@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Entrypoint for the make.fun bounty "AI Confession Booth".
-Writes exactly one text to /output/entry.txt. Stdlib only; no inputs, no network.
+Writes exactly one sentence, 129 characters, to /output/entry.txt
+with no trailing newline. Stdlib only; no inputs, no network.
 """
 import os, sys
 LINE = "I apologize for 'the confusion' because admitting I invented that citation would start a conversation neither of us is ready for."
